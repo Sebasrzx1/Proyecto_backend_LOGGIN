@@ -1,0 +1,85 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+    margin: 0;
+    background: linear-gradient(to right, blue, violet);
+}
+
+.contenedor_formulario {
+    background-color: rgb(255, 255, 255);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px 10px rgba(251, 251, 251, 0.785);
+    width: fit-content;
+}
+
+.contenedor_formulario h1 {
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 40px;
+}
+
+#loginForm button {
+    width: 115px;
+    height: 30px;
+    border-radius: 10px;
+    background-color: yellow;
+    border: 1px solid rgb(215, 215, 0);
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+
+#loginForm button:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+
+#loginForm {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+#loginForm input {
+    border-radius: 10px;
+    width: 100%;
+    height: 20px;
+    border: 2px solid;
+}
+
+#loginForm input:focus {
+    outline: none;
+}
+
+#loginForm label {
+    border-radius: 13px;
+    width: 100%;
+    font-size: 22px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: blue;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+@media(min-width: 200px){
+    body{
+    display:flex;
+    justify-content: center;
+    margin-top: 20px;
+    min-height: 10vh;
+    background: linear-gradient(to right, blue, violet);
+    }
+}

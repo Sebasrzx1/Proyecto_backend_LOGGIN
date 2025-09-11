@@ -2,7 +2,7 @@ const API_URL = 'http://localhost:3000/api';
 let productos = [];
 
 // Elementos del DOM
-const productoForm = document.getElementById('personaForm');
+const productoForm = document.getElementById('productoForm');
 const btnCancelar = document.getElementById('btnCancelar');
 const imagenInput = document.getElementById('imagen');
 const previewImagen = document.getElementById('previewImagen');
@@ -19,8 +19,9 @@ document.addEventListener('DOMContentLoaded', () => {
     if (usuarioNombre && usuarioDescripcion) {
         const infoUsuario = document.createElement('div');
         infoUsuario.innerHTML = `
-            <p>Bienvenido, ${usuarioNombre} ${usuarioDescripcion} |
-                <a href="#" id="btnCerrarSesion">Cerrar sesión</a>
+            <p style="background-color: rgb(130, 123, 253); color: white; border-radius:10px; padding:10px;     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+display:flex; align-items:center; justify-content:end; gap:10px; font-size:22px">Bienvenido, ${usuarioNombre} ${usuarioDescripcion} |
+                <a href="#" id="btnCerrarSesion" style="color:white; background-color:red; padding:5px; border-radius:5px; text-decoration:none; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: bold; font-size:15px;">Cerrar sesión</a>
             </p>
         `;
         document.body.insertBefore(infoUsuario, document.body.firstChild);
